@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CaseCard",
+  "type": "object",
+  "required": [
+    "case_id",
+    "case_name_cn",
+    "fit",
+    "core_problem",
+    "solution",
+    "cim_mapping"
+  ],
+  "properties": {
+    "case_id": {
+      "type": "string"
+    },
+    "case_name_cn": {
+      "type": "string"
+    },
+    "case_name_en": {
+      "type": "string"
+    },
+    "fit": {
+      "type": "string"
+    },
+    "core_problem": {
+      "type": "string"
+    },
+    "solution": {
+      "type": "string"
+    },
+    "cim_mapping": {
+      "type": "object"
+    },
+    "proof_value": {
+      "type": "string"
+    },
+    "usable_for": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

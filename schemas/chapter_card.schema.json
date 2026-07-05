@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ChapterCard",
+  "type": "object",
+  "required": [
+    "chapter_id",
+    "title",
+    "chapter_question",
+    "core_answer",
+    "key_concepts"
+  ],
+  "properties": {
+    "chapter_id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "chapter_question": {
+      "type": "string"
+    },
+    "core_answer": {
+      "type": "string"
+    },
+    "key_concepts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "recommended_for": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "input_problem": {
+      "type": "string"
+    },
+    "output_asset": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,94 @@
+CEO:
+  purpose: 判断是否启动场景智能项目，以及如何从 AI 工具投入转向场景资产投入。
+  reading_path:
+  - 序言
+  - Ch1 场景盲视
+  - Ch6 C-I-M 总框架
+  - Ch17 结构诊断
+  - Ch26 终极落点
+  - 结束语
+  expected_output:
+  - 是否启动场景智能项目
+  - C-I-M 三层投入判断
+  - CEO 场景智能仪表盘九指标
+  recommended_prompts:
+  - 请用 C-I-M 框架诊断我们公司的 AI 投入结构。
+  - 请判断我们是否存在 I 层过重、C 层空心、M 层断路。
+CDO_CTO:
+  purpose: 理解场景智能的工程架构、数据语义层、图谱、规则与记忆机制。
+  reading_path:
+  - 序言
+  - Ch6 C-I-M 总框架
+  - Ch7 场景飞轮
+  - Ch8-Ch11 C-I-M 三层架构
+  - Ch17-Ch22 六步落地
+  - 附录 B
+  expected_output:
+  - 场景图谱方案
+  - 记忆层方案
+  - If-Context-Then 规则体系
+  - Write-Back 机制
+  recommended_prompts:
+  - 请为一个企业级 Agent 项目设计 C-I-M 技术架构。
+  - 请列出场景图谱的核心节点、边、属性和更新机制。
+CMO_CXO:
+  purpose: 理解传统 CX 如何在 AI 和 Agent 时代升级为 CX/AX 双轨体验体系。
+  reading_path:
+  - Ch2 机器客户
+  - Ch3 CX 与 AX 双轨
+  - Ch12 洞察、设计与产品重构
+  - Ch13 营销销售服务重构
+  - Ch24 Agent 治理
+  - Ch25 风险治理
+  expected_output:
+  - CX/AX 双轨体验评估
+  - 场景化体验运营方案
+  - Agent-ready 服务清单
+  recommended_prompts:
+  - 请用 CX/AX 双轨评估我们的服务体系。
+  - 请把客户旅程图升级为 AI 可读的场景图谱。
+Product_Manager_Context_Architect:
+  purpose: 把概念、框架、规则、图谱和薄壳启动方法转化为可执行的产品与场景资产工作流。
+  reading_path:
+  - Ch4 场景定义
+  - Ch5 场景资产
+  - Ch9 场景图谱
+  - Ch16 场景架构师
+  - Ch19 规则定义
+  - Ch20 薄壳启动
+  expected_output:
+  - 场景卡
+  - 场景资产路线图
+  - 规则卡
+  - 薄壳上线计划
+  recommended_prompts:
+  - 请帮我把这个功能重构为一个场景资产。
+  - 请输出这个场景的 If-Context-Then 规则卡。
+HR_OD:
+  purpose: 理解 AI 时代体验组织和角色体系如何重构。
+  reading_path:
+  - Ch15 场景中台
+  - Ch16 场景架构师与角色体系
+  - Ch22 规模化
+  - Ch25 权力重分配
+  expected_output:
+  - 新角色定义
+  - 组织协同机制
+  - 岗位能力模型
+  recommended_prompts:
+  - 请设计 Context Architect 的岗位职责和能力模型。
+  - 请评估现有体验团队向场景智能团队转型的路径。
+Researcher_Analyst:
+  purpose: 从理论、案例、术语和行业框架角度系统理解场景智能。
+  reading_path:
+  - 附录 A 术语表
+  - 附录 E 参考文献
+  - 序言
+  - 全书顺读
+  - 案例集
+  expected_output:
+  - 理论框架综述
+  - 术语体系
+  - 案例对比分析
+  recommended_prompts:
+  - 请比较场景智能与 Context Engineering、AI Factory、知识图谱之间的关系。

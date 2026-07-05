@@ -1,0 +1,10 @@
+{"question": "场景智能和提示词工程有什么区别？", "answer": "提示词工程主要解决一次交互中的表达和指令问题，偏 I 层；场景智能解决企业如何长期沉淀场景理解、规则、记忆和组织判断能力，覆盖 C-I-M 三层。", "related_chapters": ["Ch6", "Ch19"], "related_concepts": []}
+{"question": "场景智能和数据中台有什么区别？", "answer": "数据中台主要回答数据在哪里、怎么查、如何治理；场景智能回答这些事实在当前处境下意味着什么、下一步应该如何判断和行动。", "related_chapters": ["Ch4", "Ch15"], "related_concepts": []}
+{"question": "什么是场景？", "answer": "场景是让判断成立的最小上下文，是多主体参与、围绕意图的动态处境结构。", "related_chapters": ["Ch4"], "related_concepts": []}
+{"question": "为什么说场景资产是 AI 时代护城河？", "answer": "因为它来自长期真实关系中的处境理解，具备积累性、专属性和复利性，无法像工具和结构化数据一样被快速复制。", "related_chapters": ["Ch5"], "related_concepts": []}
+{"question": "C-I-M 三层分别是什么？", "answer": "C 是 Context 场景层，负责处境理解和判断；I 是 Interaction 交互层，负责执行与响应；M 是 Memory 记忆层，负责写回、沉淀与复利。", "related_chapters": ["Ch6"], "related_concepts": []}
+{"question": "CX 和 AX 的关系是什么？", "answer": "CX 面向人类客户，AX 面向智能体客户；两者共享 C 层和 M 层，只在 I 层根据人类界面与机器接口分流。", "related_chapters": ["Ch3", "Ch6"], "related_concepts": []}
+{"question": "企业如何选择第一个场景智能落地场景？", "answer": "优先选择同时满足高频、高影响、可衡量、AI 信号密度高的场景，先做薄壳闭环而不是全面铺开。", "related_chapters": ["Ch18", "Ch20"], "related_concepts": []}
+{"question": "为什么数字员工经常做不出业务价值？", "answer": "很多数字员工只是在 I 层自动执行任务，没有 C 层场景理解和 M 层写回机制，因此无法形成越用越懂、越做越准的飞轮。", "related_chapters": ["Ch6", "Ch11", "Ch17"], "related_concepts": []}
+{"question": "什么是机器客户？", "answer": "机器客户是以 Agent 形态替人或组织完成评估、选择、采购和调用的客户主体。它们关注可靠性、可读性、可执行性和异常处理质量。", "related_chapters": ["Ch2", "Ch3"], "related_concepts": []}
+{"question": "什么是场景架构师？", "answer": "场景架构师是负责把业务经验、客户洞察和组织判断转化为 AI 可调用规则、图谱与记忆机制的关键角色。", "related_chapters": ["Ch16", "Ch19"], "related_concepts": []}

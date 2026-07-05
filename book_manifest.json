@@ -1,0 +1,49 @@
+{
+  "book_title_cn": "场景智能",
+  "book_title_en": "Context Intelligence",
+  "subtitle_cn": "AI 时代体验竞争新法则",
+  "subtitle_en": "The C-I-M Framework for the AI Era",
+  "core_thesis_cn": "场景最深者赢。",
+  "core_thesis_en": "The deepest context wins.",
+  "core_formula_cn": "竞争优势 = 场景深度 × 记忆复利",
+  "core_formula_en": "Competitive Advantage = Context Depth × Memory Compounding",
+  "framework": {
+    "name": "C-I-M",
+    "layers": [
+      {
+        "letter": "C",
+        "name": "Context",
+        "cn": "场景层",
+        "role": "处境理解与判断"
+      },
+      {
+        "letter": "I",
+        "name": "Interaction",
+        "cn": "交互层",
+        "role": "执行与响应"
+      },
+      {
+        "letter": "M",
+        "name": "Memory",
+        "cn": "记忆层",
+        "role": "写回、沉淀与复利"
+      }
+    ]
+  },
+  "primary_audiences": [
+    "CEO",
+    "CDO/CTO",
+    "CMO/CXO",
+    "产品经理",
+    "Context Architect",
+    "HR/OD",
+    "研究者",
+    "Agent Builder"
+  ],
+  "canonical_url": "https://www.readcontextintelligence.com/",
+  "repository_type": "agent-readable knowledge kit",
+  "version": "0.1.0",
+  "created_at": "2026-07-05",
+  "full_book_included": false,
+  "rights_note": "This repository does not include the full manuscript. It contains selected summaries, metadata, templates, and agent-readable navigation materials."
+}

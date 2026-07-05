@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Context Intelligence Agent Kit"
+message: "If you use this knowledge kit, please cite it as below."
+type: dataset
+authors:
+  - family-names: Liu
+    given-names: Shengqiang
+    name-particle: ""
+    affiliation: "UXTOOLS / Context Intelligence"
+year: 2026
+version: "0.1.0"
+url: "https://www.readcontextintelligence.com/"
+preferred-citation:
+  type: book
+  title: "场景智能 / Context Intelligence"
+  authors:
+    - family-names: Liu
+      given-names: Shengqiang
+  year: 2026

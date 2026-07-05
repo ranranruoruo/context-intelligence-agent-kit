@@ -1,0 +1,36 @@
+C-I-M Framework:
+  definition: C-I-M 是由 Context、Interaction、Memory 构成的 AI 时代体验竞争底层架构。
+  zh: C-I-M 框架
+CX / AX Dual Track:
+  definition: CX 与 AX 是同一套场景底座面向人类客户与机器客户的两条体验轨道。
+  zh: CX / AX 双轨
+Context:
+  definition: 场景是让判断成立的最小上下文。
+  zh: 场景
+Context Architect:
+  definition: 场景架构师是定义 AI 决策语义、场景规则和跨职能场景资产的关键角色。
+  zh: 场景架构师
+Context Asset:
+  definition: 场景资产是可重复、可调用、可校准、可迁移的处境理解机制。
+  zh: 场景资产
+Context Flywheel:
+  definition: 场景飞轮是 C 判断、I 执行、M 写回、再更新 C 的闭环机制。
+  zh: 场景飞轮
+Context Graph:
+  definition: 场景图谱是场景资产的结构化技术载体。
+  zh: 场景图谱
+Context Platform:
+  definition: 场景中台是在现有组织结构上叠加的场景协同基础设施。
+  zh: 场景中台
+Context as a Service:
+  definition: CaaS 是把特定场景下的精准判断与响应能力作为服务对外提供。
+  zh: CaaS
+Decision Trace:
+  definition: Decision Trace 是 AI 决策过程的可审计轨迹。
+  zh: Decision Trace
+Machine Customer:
+  definition: 机器客户是以 Agent 形态替人或组织完成评估、选择、采购和调用的客户主体。
+  zh: 机器客户
+Write-Back:
+  definition: Write-Back 是每次交互后把结果、判断依据和决策轨迹写回记忆层的机制。
+  zh: Write-Back

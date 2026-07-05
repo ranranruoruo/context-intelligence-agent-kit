@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ConceptCard",
+  "type": "object",
+  "required": [
+    "id",
+    "term_cn",
+    "term_en",
+    "short_definition",
+    "full_definition",
+    "recommended_chapters"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "term_cn": {
+      "type": "string"
+    },
+    "term_en": {
+      "type": "string"
+    },
+    "short_definition": {
+      "type": "string"
+    },
+    "full_definition": {
+      "type": "string"
+    },
+    "why_it_matters": {
+      "type": "string"
+    },
+    "not_equal_to": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "cim_mapping": {
+      "type": "object"
+    },
+    "recommended_chapters": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "typical_questions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}
